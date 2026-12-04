@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Activity Portal</title>
+</head>
+<hr><!--Horizontal Rule-->
+<hr><!--Horizontal Rule-->
+<body>
+    <h1>Student Activity Management Portal</h1>
+
+   <button type="button" onclick="location.href='#events'" style="background-color: blue; color: white; font-size: 18.7px;">Events</button><br>
+    <button type="button" onclick="location.href='#activities'" style="background-color: blue; color: white; font-size: 18.7px;">Activities</button><br>
+    <button type="button" onclick="location.href='#register'" style="background-color: blue; color: white; font-size: 18.7px;">Register</button>
+    <hr><!--Horizontal Rule-->
+
+    <h2 id="events">Upcoming Events</h2>
+
+    <h3>CodeSprint Hackathon</h3>
+    <p>Date: 5 December 2026</p>
+    <p>Venue: Main Hall</p>
+
+    <h3>Cultural Fest</h3>
+    <p>Date: 12 December 2026</p>
+    <p>Venue: Open Theatre</p>
+
+    <h2 id="activities">University Activities</h2>
+    <ul>
+        <li>Robotics Club</li>
+        <li>Debate Society</li>
+        <li>Sports Committee</li>
+    </ul>
+
+    <h2 id="register">Student Registration</h2>
+    <form>
+        <p>
+            Name:
+            <input type="text">
+        </p>
+
+        <p>
+            Email:
+            <input type="email">
+        </p>
+
+        <p>
+            Event:
+            <select>
+                <option>CodeSprint Hackathon</option>
+                <option>Cultural Fest</option>
+            </select>
+        </p>
+
+        <p>
+            Year:<br>
+            <input type="radio" name="year"> 1st
+            <input type="radio" name="year"> 2nd
+            <input type="radio" name="year"> 3rd
+        </p>
+
+        <p>
+            Interests:<br>
+            <input type="checkbox"> Tech
+            <input type="checkbox"> Arts
+        </p>
+
+        <p>
+            Notes:<br>
+            <textarea rows="3" cols="30"></textarea>
+        </p>
+
+        <input type="submit" value="Submit">
+    </form>
+<hr><!--Horizontal Rule-->
+<hr><!--Horizontal Rule-->
+    <h2>Notices</h2>
+    <p>ID card is mandatory at event entry.</p>
+<hr><!--Horizontal Rule-->
+  
+</body>
+</html>
