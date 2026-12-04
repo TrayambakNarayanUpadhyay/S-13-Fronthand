@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Campus Dashboard</title>
+  <link rel="stylesheet" href="stylee.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🎓 NovaTech Campus</div>
+    <nav class="nav">
+      <a href="#events">Home</a>
+      <a href="#events">Events</a>
+      <a href="#clubs">Clubs</a>
+      <a href="#services">Services</a>
+    </nav>
+    <div class="header-actions">
+      <div class="live-clock" role="group" aria-label="Current local date and time">
+        <time id="clock-time">--:--:--</time>
+        <time id="clock-date">Loading date</time>
+      </div>
+      <button id="theme-btn" class="btn" type="button" aria-label="Switch to dark theme">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="toolbar">
+      <h1>Smart Campus Dashboard</h1>
+      <button id="layout-btn" class="btn" type="button" aria-pressed="false">Toggle Wide Cards</button>
+    </div>
+
+    <section class="grid" id="grid">
+      <div class="card-box" id="events">
+        <article class="card">
+          <div class="card-top"><h2>Events</h2><span class="pill">Active</span></div>
+          <label><input type="checkbox" class="item-check" /> RSVP: Tech Hackathon</label>
+          <button class="btn primary" type="button" aria-label="View Tech Hackathon details">Details</button>
+        </article>
+      </div>
+
+      <div class="card-box" id="clubs">
+        <article class="card">
+          <div class="card-top"><h2>Clubs</h2><span class="pill">Active</span></div>
+          <label><input type="checkbox" class="item-check" /> Join: Coding Club</label>
+          <button class="btn primary" type="button" aria-label="View Coding Club details">Details</button>
+        </article>
+      </div>
+
+      <div class="card-box" id="announcements">
+        <article class="card">
+          <div class="card-top"><h2>Announcements</h2><span class="urgent">Urgent</span></div>
+          <label><input type="checkbox" id="urgent-toggle" checked /> Mark Urgent</label>
+          <button class="btn primary" type="button" aria-label="View announcement details">Details</button>
+        </article>
+      </div>
+
+      <div class="card-box" id="services">
+        <article class="card">
+          <div class="card-top"><h2>Campus Services</h2><span class="pill">Active</span></div>
+          <label><input type="checkbox" class="item-check" /> Pin: Library Desk</label>
+          <button class="btn primary" type="button" aria-label="View Library Desk details">Details</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
